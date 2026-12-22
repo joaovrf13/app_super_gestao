@@ -1,13 +1,6 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-    <head>
-        <title>Super Gestão - Sobre Nós</title>
-        <meta charset="utf-8">
-        <link rel="stylesheet" href="{{ asset('css/estilo_basico.css') }}">
-    </head>
+@extends('site.layouts.basico')
 
-    <body>
-        <div class="topo">
+ <div class="topo">
 
             <div class="logo">
                 <img src={{ asset('img/logo.png') }}>
@@ -23,7 +16,7 @@
         </div>
 
         <div class="conteudo-destaque">
-        
+
             <div class="esquerda">
                 <div class="informacoes">
                     <h1>Sistema Super Gestão</h1>
@@ -68,5 +61,3 @@
                 </div>
             </div>
         </div>
-    </body>
-</html>
