@@ -1,5 +1,8 @@
 @extends('site.layouts.basico')
 
+@section('titulo', $titulo)
+
+@section('conteudo')
 <<div class="topo">
 
             <div class="logo">
@@ -62,3 +65,4 @@
                 <img src="{{ asset('img/mapa.png') }}">
             </div>
         </div>
+@endsection

@@ -1,5 +1,9 @@
 @extends('site.layouts.basico')
 
+@section('titulo', $titulo)
+
+
+@section('conteudo')
  <div class="topo">
 
             <div class="logo">
@@ -61,3 +65,4 @@
                 </div>
             </div>
         </div>
+@endsection
